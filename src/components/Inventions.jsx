@@ -5,9 +5,9 @@ import './Inventions.css';
 
 export default function Inventions() {
   return (
-    <section id="inventions" className="section-colored">
+    <section id="inventions">
       <div className="wrap">
-        <SectionTitle title="Amazing Muggle Inventions 🔌">
+        <SectionTitle title="Amazing Muggle Inventions">
           As lovingly (mis)understood by our wizard neighbours.
         </SectionTitle>
         <div className="grid">

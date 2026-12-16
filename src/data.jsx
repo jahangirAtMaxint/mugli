@@ -21,8 +21,8 @@ export const inventions = [
   {
     name: 'The Fellytone',
     aka: 'a.k.a. "telephone"',
-    color: '#ff6b9d',
-    sticker: { text: 'MUST SEE', color: '#ff6b9d' },
+    color: '#7a1f2b',
+    sticker: { text: 'MUST SEE', color: '#7a1f2b' },
     icon: 'phone',
     text: (
       <>
@@ -35,7 +35,7 @@ export const inventions = [
   {
     name: 'Eckeltricity',
     aka: 'a.k.a. "electricity"',
-    color: '#ffd93d',
+    color: '#14224d',
     icon: 'bolt',
     text: (
       <>
@@ -48,8 +48,8 @@ export const inventions = [
   {
     name: 'The Rubber Duck',
     aka: 'a.k.a. "rubber duck"',
-    color: '#4d96ff',
-    sticker: { text: 'FAN FAVE', color: '#6bcb77' },
+    color: '#7a1f2b',
+    sticker: { text: 'FAN FAVE', color: '#14224d' },
     icon: 'duck',
     text: (
       <>
@@ -62,7 +62,7 @@ export const inventions = [
   {
     name: 'The Escalator',
     aka: 'a.k.a. "moving stairs (that behave)"',
-    color: '#6bcb77',
+    color: '#14224d',
     icon: 'stairs',
     text: (
       <>
@@ -75,7 +75,7 @@ export const inventions = [
   {
     name: 'Plug Sockets',
     aka: 'a.k.a. "the little faces in the wall"',
-    color: '#9b5de5',
+    color: '#7a1f2b',
     icon: 'socket',
     text: (
       <>
