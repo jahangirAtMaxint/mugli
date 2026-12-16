@@ -1,6 +1,6 @@
 # Mugli 🦆
 
-A funny cartoon landing page for proud Muggles, built with React and Vite. It uses plain CSS and needs no network access at runtime.
+A wizard-school styled landing page for proud Muggles, built with React and Vite: midnight blue, burgundy and gold, parchment cards, floating candles and a starry castle sky. It uses plain CSS and SVG, only system/locally installed serif fonts, and needs no network access at runtime.
 
 ## Run it
 
@@ -24,15 +24,17 @@ npm run preview   # serve the production build locally
 src/
   App.jsx                 page layout plus shared confetti and toast state
   data.jsx                jokes, inventions, spells, reviews and perks
-  styles/global.css       colours, buttons, sections, toast and confetti
+  styles/global.css       palette, fonts, parchment, buttons, toast and confetti
   components/
-    Nav.jsx               sticky top bar
-    Hero.jsx              headline and the joke-telling Muggle
-    MuggleCharacter.jsx   SVG Muggle with a rubber duck
+    NightSky.jsx          fixed starry sky, moon, shooting stars, floating candles
+    Nav.jsx               sticky top bar with the original Mugli duck crest
+    Hero.jsx              headline, castle silhouette and the joke-telling Muggle
+    Castle.jsx            original SVG castle silhouette with lit windows
+    MuggleCharacter.jsx   storybook SVG Muggle with a rubber duck
     Inventions.jsx        "Amazing Muggle Inventions" grid
     InventionCard.jsx     one invention card (Fellytone, Eckeltricity, …)
     MuggleTest.jsx        "Cast the Spell!" quiz (always 100% Muggle)
-    Reviews.jsx           silly wizard reviews
+    Reviews.jsx           silly wizard reviews on sealed parchment letters
     JoinClub.jsx          "Join the Non-Magical Club" call to action
-    Footer.jsx, Toast.jsx, Confetti.jsx, Wave.jsx, SectionTitle.jsx
+    Footer.jsx, Toast.jsx, Confetti.jsx, Divider.jsx, SectionTitle.jsx
 ```
