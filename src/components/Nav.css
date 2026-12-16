@@ -2,8 +2,11 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: var(--cream);
-  border-bottom: 4px solid var(--ink);
+  background: rgba(6, 11, 31, 0.82);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--gold-dark);
+  box-shadow: 0 1px 0 rgba(243, 217, 139, 0.15), 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 .nav .wrap {
   display: flex;
@@ -13,52 +16,66 @@
   gap: 12px;
 }
 .logo {
-  font-size: 1.9rem;
-  font-weight: 900;
-  letter-spacing: 1px;
   text-decoration: none;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
-.logo .badge {
-  display: inline-block;
-  background: var(--pink);
-  color: #fff;
-  border: 3px solid var(--ink);
-  border-radius: 12px;
-  padding: 0 10px;
-  transform: rotate(-4deg);
-  box-shadow: 3px 3px 0 var(--ink);
+.crest {
+  width: 38px;
+  height: 44px;
+  flex: none;
+  filter: drop-shadow(0 0 6px rgba(243, 217, 139, 0.35));
+}
+.logo-text {
+  font-family: var(--display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+  text-shadow: 0 0 12px rgba(243, 217, 139, 0.35);
+}
+.logo-text small {
+  display: block;
+  font-family: var(--serif);
+  font-size: 0.62rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.12em;
+  color: #cdbb93;
+  margin-top: 4px;
 }
 .nav ul {
   display: flex;
-  gap: 22px;
+  gap: 26px;
   list-style: none;
-  font-weight: 700;
+  font-family: var(--display);
+  letter-spacing: 0.05em;
 }
 .nav ul a {
   text-decoration: none;
   position: relative;
+  color: #e9dcbc;
+  transition: color 0.2s;
 }
 .nav ul a::after {
   content: '';
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -3px;
-  height: 4px;
-  background: var(--pink);
-  border-radius: 4px;
+  bottom: -4px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
   transform: scaleX(0);
-  transition: transform 0.2s;
+  transition: transform 0.25s;
 }
-.nav ul a:hover::after {
-  transform: scaleX(1);
-}
+.nav ul a:hover { color: var(--gold-light); }
+.nav ul a:hover::after { transform: scaleX(1); }
 
 @media (max-width: 820px) {
-  .nav ul {
-    display: none;
-  }
+  .nav ul { display: none; }
+}
+@media (max-width: 400px) {
+  .logo-text small { display: none; }
 }

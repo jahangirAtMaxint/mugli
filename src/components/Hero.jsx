@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import MuggleCharacter from './MuggleCharacter.jsx';
+import Castle from './Castle.jsx';
 import { muggleJokes } from '../data.jsx';
 import './Hero.css';
 
@@ -10,6 +11,15 @@ function pickNewJoke(current) {
   }
   return next;
 }
+
+const SPARKLES = [
+  { top: '6%', left: '8%', size: 22, delay: 0 },
+  { top: '18%', right: '2%', size: 16, delay: 0.7 },
+  { top: '48%', left: '-2%', size: 14, delay: 1.3 },
+  { bottom: '22%', right: '4%', size: 24, delay: 0.4 },
+  { top: '34%', right: '16%', size: 10, delay: 1.9 },
+  { bottom: '34%', left: '12%', size: 12, delay: 2.4 },
+];
 
 export default function Hero() {
   const [jokeIdx, setJokeIdx] = useState(0);
@@ -22,13 +32,15 @@ export default function Hero() {
 
   return (
     <header className="hero" id="top">
+      <Castle />
       <div className="wrap">
-        <div>
+        <div className="hero-copy">
           <span className="tag">✨ 0% magic · 100% vibes</span>
           <h1>
             <span className="big">Mugli</span>
-            <br />
-            Proudly <span className="hl">Non-Magical</span> Since Forever
+            <span className="sub">
+              Proudly <span className="hl">Non-Magical</span> Since Forever
+            </span>
           </h1>
           <p className="lead">
             We can't fly on broomsticks. We can't turn teacups into tortoises. But we <em>did</em>{' '}
@@ -38,17 +50,24 @@ export default function Hero() {
             <a href="#quiz" className="btn">
               Am I a Muggle? 🤔
             </a>
-            <a href="#inventions" className="btn blue">
+            <a href="#inventions" className="btn ghost">
               See Our "Spells" ⚡
             </a>
           </div>
         </div>
 
         <div className="hero-art">
-          <div className="blob" />
-          <span className="star" style={{ top: '2%', left: '4%' }}>⭐</span>
-          <span className="star" style={{ bottom: '10%', left: '-2%', animationDelay: '.6s' }}>✨</span>
-          <span className="star" style={{ top: '40%', right: '-4%', animationDelay: '1.1s' }}>💫</span>
+          <div className="arch-window" />
+          {SPARKLES.map((s, i) => {
+            const { size, delay, ...pos } = s;
+            return (
+              <span
+                key={i}
+                className="sparkle"
+                style={{ ...pos, width: size, height: size, animationDelay: `${delay}s` }}
+              />
+            );
+          })}
 
           <div className="speech" aria-live="polite" key={jokeIdx}>
             {muggleJokes[jokeIdx]}
